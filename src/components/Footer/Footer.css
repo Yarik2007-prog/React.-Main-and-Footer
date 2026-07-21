@@ -1,0 +1,9 @@
+footer{
+    border-top: 3px solid var(--goldColor);
+    color: var(--lightColor);
+}
+
+footer > ul{
+    display: flex;
+    justify-content: space-around;
+}

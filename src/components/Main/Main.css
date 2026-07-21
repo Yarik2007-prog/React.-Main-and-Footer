@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+.poster-and-info {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.poster-and-info > div{
+    width: 550px;
+    min-width: 350px;
+}
+
+.poster{
+    min-width: 250px;
+}
+
+h1 {
+    color: var(--goldColor);
+    font-family: var(--fontCinzel);
+}
+
+h3 {
+    display: flex;
+    color: var(--goldColor);
+    font-family: var(--fontCinzel);
+    align-items: center;
+    gap: 15px;
+    margin-left: 30px;
+}
+
+h3::after{
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--goldColor);
+}
+
+li {
+    color: var(--lightColor);
+    font-family: var(--fontCinzel);
+}
+
+.list-info{
+    display: flex;
+    gap: 50px;
+}
+
+ ul {
+    list-style: none;
+}
+
+.story{
+    color: var(--lightColor);
+    font-family: var(--fontCinzel);
+}
+
+.story > p{
+    text-align: center;
+    margin-left: 30px;
+}
